@@ -477,3 +477,6 @@ table.data tr.row-exec td { background: #eef1fe; }
 
   .footer-grid { gap: 20px; }
 }
+
+/* No double-tap zoom; pinch zoom stays. */
+* { touch-action: manipulation; }
