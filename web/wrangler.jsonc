@@ -1,4 +1,5 @@
 {
+  "observability": { "enabled": true },
   // Corridor is a Next.js static export (output: "export") served by
   // Cloudflare Workers Static Assets. A thin Worker (worker.js) runs first
   // only to redirect HTTP -> HTTPS, then defers to the ASSETS binding.
