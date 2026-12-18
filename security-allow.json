@@ -1,0 +1,5 @@
+{
+  "allow": [
+    { "rule": "a03-csv-formula", "file": "web/src/components/DownloadBar.tsx", "reason": "static download links to curated research CSVs built offline by tools/build_outputs.py; no visitor input or export code runs here" }
+  ]
+}
